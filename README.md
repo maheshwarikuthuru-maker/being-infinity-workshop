@@ -1,1 +1,0 @@
-# being-infinity-workshop
